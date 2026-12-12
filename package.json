@@ -1,0 +1,18 @@
+{
+  "name": "free-bike-repair-directory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A warm, plain-English directory of community bike shops, earn-a-bike programs, free repair clinics, and bike co-ops, with printable repair-day tools.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test",
+    "verify-links": "node tools/verify-links.mjs",
+    "verify-links:external": "node tools/verify-links.mjs --external"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
